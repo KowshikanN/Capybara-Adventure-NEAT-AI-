@@ -14,7 +14,7 @@ flowchart TD
 subgraph group_runtime["Runtime and Evolution"]
   node_launcher["Game Launcher<br/>[MainAI.py]"]
   node_trainer["NEAT Trainer<br/>[NeatAI.py]"]
-  node_configuration["NEAT Configuration"]
+  node_configuration["NEAT Configuration"]<br/>[config-feedforward.txt]"]
   node_population["Population Evolution<br/>[NeatAI.py]"]
   node_generation["Generation Simulation<br/>[NeatAI.py]"]
 end
@@ -22,7 +22,7 @@ end
 subgraph group_game["Game World"]
   node_cappy["Capybara Physics<br/>[Cappy.py]"]
   node_obstacles["Tree Obstacles<br/>[Obstacles.py]"]
-  node_assets["Game Assets"]
+  node_assets["Game Assets<br/>[Assets/]"]
 end
 
 subgraph group_presentation["Display"]
