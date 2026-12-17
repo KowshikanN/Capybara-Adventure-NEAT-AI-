@@ -14,7 +14,7 @@ flowchart TD
 subgraph group_runtime["Runtime and Evolution"]
   node_launcher["Game Launcher<br/>[MainAI.py]"]
   node_trainer["NEAT Trainer<br/>[NeatAI.py]"]
-  node_configuration["NEAT Configuration"]<br/>[config-feedforward.txt]"]
+  node_configuration["NEAT Configuration<br/>[config-feedforward.txt]"]
   node_population["Population Evolution<br/>[NeatAI.py]"]
   node_generation["Generation Simulation<br/>[NeatAI.py]"]
 end
